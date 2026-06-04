@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Kanit', sans-serif;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.title {
+  color: #0f172a;
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 48px;
+  font-weight: 300;
+}
+
+.place-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* ─── สไตล์การ์ด ─── */
+.place-card {
+  width: 300px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* เมาส์ชี้แล้วการ์ดลอย */
+.place-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+}
+
+.place-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.place-content {
+  padding: 24px;
+}
+
+.place-content h2 {
+  color: #1e293b;
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+/* ─── จัดระเบียบป้ายแท็กให้อยู่ขนานกัน ─── */
+.place-tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.place-tags p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 400;
+  padding: 4px 12px;
+  border-radius: 8px;
+}
+
+/* ป้ายจังหวัด */
+.place-tags p:nth-child(1) {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+/* ป้ายประเภท */
+.place-tags p:nth-child(2) {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+/* รายละเอียด */
+.place-desc {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 300;
+}

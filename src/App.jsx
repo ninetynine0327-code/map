@@ -1,0 +1,28 @@
+import "./App.css";
+import places from "./data/places";
+import PlaceCard from "./components/PlaceCard";
+
+function App() {
+  return (
+    <div className="container">
+      <h1 className="title">สถานที่ท่องเที่ยวในจังหวัดของฉัน</h1>
+      <p className="subtitle">แสดงข้อมูลด้วย React Props, map และ Component</p>
+
+      <div className="place-list">
+        {/* ตรงนี้จะดึงข้อมูล ID 5 และ 6 ที่เราเพิ่มเข้าไปมาสร้างเป็น Card ใหม่ทันที */}
+        {places.map((place) => (
+          <PlaceCard
+            key={place.id}
+            name={place.name}
+            province={place.province}
+            type={place.type}
+            description={place.description}
+            image={place.image}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default App;
